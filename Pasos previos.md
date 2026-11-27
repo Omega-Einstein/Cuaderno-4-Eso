@@ -236,7 +236,7 @@ Al empezar el **void loop** agarramos la distancia que recibimos con el **sensor
 
 El objetivo de este reto es añadir un potenciómetro para elegir la distancia a la que se activa el LED. Al girarlo, se cambia el límite de proximidad que recibe el sensor ultrasonico.
 
-# Imagen del programa
+## Imagen del programa
 
 <p align="center">
 <img src="Imágenes/programa2.jpg" width="600" height="600" />
@@ -250,3 +250,17 @@ Lo primero se definen los pines del **sensor ultrasónico**, el **diodo led** y 
 En el **void setup** se inicia la comunicación serie a 9600 baudios y se configura el **diodo led** como salida.
 
 Al empezar el **void loop** leemos el valor del **potenciómetro** mediante **analogRead** y se mide la distancia que recibe el **sensor ultrasónico**. Mapeamos el valor recibimos del potenciómetro desde el **0 al 1023** a un rango entre **0 y 40** que será la cantidad en centímetros que también mandaremos al monitor serie. Con un condicional **if** detectamos si la distancia es menor a el limite que hemos establecido nosotros mismos con el potenciómetro, si es menor este encenderá el diodo led, si es mayor este se apagara. 
+
+# 7. Servomotor
+
+En este reto trata sobre hacer que un **servomotor** se mueva poco a poco. En este caso, este primero se establece a **0** grados, después a **90** y después a **180** con una separación de **delay** de **1000** milisegundos, y al acabar el **loop** este vuelva a hacerlo.
+
+## Montaje en Tinkercad
+
+<img width="749" height="504" alt="image" src="https://github.com/user-attachments/assets/d489497f-9d7a-4ce4-9055-c20d52e6e073" />
+
+Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio.
+
+
+https://github.com/user-attachments/assets/fe21c71c-cc05-4a40-8a26-a0ca15cc7af1
+
