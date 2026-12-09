@@ -255,12 +255,18 @@ Al empezar el **void loop** leemos el valor del **potenciómetro** mediante **an
 
 En este reto trata sobre hacer que un **servomotor** se mueva poco a poco. En este caso, este primero se establece a **0** grados, después a **90** y después a **180** con una separación de **delay** de **1000** milisegundos, y al acabar el **loop** este vuelva a hacerlo.
 
+## Código
+
+<img width="610" height="506" alt="image" src="https://github.com/user-attachments/assets/8052eafb-aee4-49bc-91c0-5fc55b373732" />
+
 ## Montaje en Tinkercad
 
 <img width="749" height="504" alt="image" src="https://github.com/user-attachments/assets/d489497f-9d7a-4ce4-9055-c20d52e6e073" />
 
 Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio.
 
+# 7.1 Reto no dirigido 4
 
-https://github.com/user-attachments/assets/fe21c71c-cc05-4a40-8a26-a0ca15cc7af1
+# 7.2 Reto no dirigido 5
 
+# 7.3 Reto no dirigido 6
