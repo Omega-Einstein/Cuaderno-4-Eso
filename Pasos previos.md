@@ -388,6 +388,10 @@ La distancia se convierte en un valor de **0 a 180** mediante mapeado y se muest
 
 Finalmente, el **servomotor** gira según el valor calculado y el proceso se repite continuamente.
 
+## Diagrama 
+
+<img width="493" height="939" alt="Sin título (4)" src="https://github.com/user-attachments/assets/2664bcaf-6ee1-4669-a67c-9538fde26628" />
+
 ## Video
 
 [![Ver vídeo](https://img.youtube.com/vi/p1TEmQbbqbo/0.jpg)](https://www.youtube.com/watch?v=p1TEmQbbqbo)
