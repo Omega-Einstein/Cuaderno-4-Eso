@@ -318,6 +318,10 @@ El segundo bucle for hace que vuelva desde **180°** hasta **0°**, disminuyendo
 
 **delay(20)** establece una pausa de 20 milisegundos entre cada movimiento, haciendo que el giro sea más suave. Todo el proceso se repite continuamente.
 
+## Diagrama
+
+<img width="891" height="722" alt="Sin título (2)" src="https://github.com/user-attachments/assets/4efde25c-c505-45bf-b7a8-04f5c844124e" />
+
 ## Montaje en Tinkercad
 
 <img width="784" height="539" alt="image" src="https://github.com/user-attachments/assets/02cd0aed-7565-4dbc-9b1d-9a2c9de97df7" />
