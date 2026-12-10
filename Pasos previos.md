@@ -275,6 +275,8 @@ Este proceso se repite continuamente, haciendo que el servomotor se mueva entre 
 
 <img width="749" height="504" alt="image" src="https://github.com/user-attachments/assets/d489497f-9d7a-4ce4-9055-c20d52e6e073" />
 
+[![Ver vídeo](https://img.youtube.com/vi/-4svZsZGNGY/0.jpg)](https://www.youtube.com/watch?v=-4svZsZGNGY)
+
 # 7.1 Reto no dirigido 4
 
 El objetivo es igual que en el 7, donde se trata sobre hacer que un **servomotor** se mueva poco a poco, pero en este caso se debe de mover mediante un **for**.
