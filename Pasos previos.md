@@ -260,7 +260,9 @@ Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio
 
 ## Código
 
+<p align="center">
 <img width="610" height="506" alt="image" src="https://github.com/user-attachments/assets/8052eafb-aee4-49bc-91c0-5fc55b373732" />
+</p>
 
 **#include <Servo.h>** Incluye la librería necesaria para controlar el servomotor.
 **Servo hombro** Crea la variante que permitirá controlar el servomotor llamado hombro.
@@ -270,6 +272,12 @@ En el **void setup()** se inicia la comunicación serie a **9600 baudios** y se 
 **hombro.attach(pinhombro)** Conecta el servomotor al pin indicado para poder controlarlo.
 En el **void loop()** El servomotor gira primero a **0°**, después a **90°** y finalmente a **180°**, esperando 1000 milisegundos entre cada movimiento.
 Este proceso se repite continuamente, haciendo que el servomotor se mueva entre esas tres posiciones.
+
+## Diagrama
+
+<p align="center">
+<img width="370" height="1643" alt="Sin título (1)" src="https://github.com/user-attachments/assets/b8bcba17-54f7-4e8f-9a34-884f3b1e6d95" />
+</p>
 
 ## Montaje en Tinkercad
 
