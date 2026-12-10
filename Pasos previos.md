@@ -256,12 +256,13 @@ Al empezar el **void loop** leemos el valor del **potenciómetro** mediante **an
 En este reto trata sobre hacer que un **servomotor** se mueva poco a poco. En este caso, este primero se establece a **0** grados, después a **90** y después a **180** con una separación de **delay** de **1000** milisegundos, y al acabar el **loop** este vuelva a hacerlo.
 
 Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio.
+**<Servo.h>** Es la librería del servomotor.
 
 ## Código
 
 <img width="610" height="506" alt="image" src="https://github.com/user-attachments/assets/8052eafb-aee4-49bc-91c0-5fc55b373732" />
-#include <Servo.h>: Incluye la librería necesaria para controlar un servomotor.
 
+**#include <Servo.h>** Incluye la librería necesaria para controlar el servomotor.
 **Servo hombro** Crea la variante que permitirá controlar el servomotor llamado hombro.
 **int pinhombro = 3** Indica que el servomotor está conectado al **pin 3**.
 **int grados** Declara una variable para guardar los grados de giro del servomotor.
@@ -276,12 +277,62 @@ Este proceso se repite continuamente, haciendo que el servomotor se mueva entre 
 
 # 7.1 Reto no dirigido 4
 
+El objetivo es igual que en el 7, donde se trata sobre hacer que un **servomotor** se mueva poco a poco, pero en este caso se debe de mover mediante un **for**.
+
+El **for** es una estructura de repetición que permite ejecutar un bloque de código varias veces. Se utiliza indicando una condición y y cómo va cambiando la variable en cada repetición.
+
 ## Codigo
 
 <img width="419" height="416" alt="image" src="https://github.com/user-attachments/assets/833897e6-e690-4d36-a55a-cbcf056e059f" />
 
+**#include <Servo.h>** Incluye la librería necesaria para controlar el servomotor.
+**Servo hombro** Crea una variable llamado hombro para manejar el servomotor.
+**int pinhombro = 3** Indica que el servomotor está conectado al **pin 3** de Arduino.
+**int grados** Declara una variable que almacena los grados de giro.
+En **void setup()** se inicia la comunicación serie a 9600 baudios y se conecta el servomotor al pin 3.
+El primer bucle **for** hace que el servomotor gire progresivamente desde **0°** hasta **180°**, aumentando un grado cada vez.
+El segundo bucle for hace que vuelva desde **180°** hasta **0°**, disminuyendo un grado cada vez.
+**delay(20)** establece una pausa de 20 milisegundos entre cada movimiento, haciendo que el giro sea más suave. Todo el proceso se repite continuamente.
+
 ## Montaje en Tinkercad
+
+<img width="784" height="539" alt="image" src="https://github.com/user-attachments/assets/02cd0aed-7565-4dbc-9b1d-9a2c9de97df7" />
 
 # 7.2 Reto no dirigido 5
 
+En este reto el objetivo era hacer girar un **servomotor** gracias a un **potenciómetro**, cada vez que girabas el **potenciómetro** el valor recibido seria mapeado a valores entre **0 y 180** para aplicarlo a el **servomotor** indicado.
+
+## Codigo
+
+**#include <Servo.h>** Incluye la librería necesaria para controlar el servomotor.
+**Servo Servo** Crea un objeto llamado Servo para manejar el servomotor.
+**int potenciometro = A0** Indica que el potenciómetro está conectado a la entrada analógica A0.
+int **valor y int rotacion** Declaran variables para guardar el valor del potenciómetro y los grados de giro.
+En **void setup()**, se conecta el servomotor al **pin 3** y se inicia la comunicación serie a **9000** baudios.
+**analogRead(potenciometro)** Lee el valor que envía el potenciómetro, entre **0 y 1023.**
+**map(valor, 0, 1023, 0, 180)** Convierte ese valor en un ángulo de giro entre **0° y 180°.**
+**Servo.write(rotacion)** Hace que el servomotor gire según la posición del potenciómetro.
+
+## Montaje en tinkercad
+
+<img width="813" height="500" alt="montaje servo potenciometro" src="https://github.com/user-attachments/assets/a0e4b2d9-9a64-4d55-91e7-70d2b1288e5c" />
+
 # 7.3 Reto no dirigido 6
+
+En este reto el objetivo era hacer girar un **servomotor** gracias a un **motor ultrasónico**, donde este calcularia la distancia recibida y mapear esos valores aun rango de **0 a 180** que se podría aplicar a este **servomotor** ya mencionado.
+
+## Codigo
+
+Se incluyen las librerías **Servo.h** y **Ultrasonic.h.**
+Se crea la variable **Servo** para el **servomotor**.
+Se definen los pines **TRIG** para el **12** y **ECHO** para el **11** del sensor ultrasónico.
+Se declaran las variables para guardar la distancia y el valor.
+Se configura el sensor ultrasónico con los pines indicados.
+En **void setup()**, se conecta el servomotor al pin 3 y se inicia la comunicación serie a **9600 baudios**.
+En el **void loop()** se mide la distancia con el **sensor ultrasónico.**
+La distancia se convierte en un valor de **0 a 180** mediante mapeado y se muestra en el monitor serie.
+Finalmente, el **servomotor** gira según el valor calculado y el proceso se repite continuamente.
+
+<p align="center">
+<vid src="Vídeos/circuit-design-terrific-crift-snaget-tinkercad-google-chrome-2026-12-04-12-10-49_Zz6OfJy5.mp4" width="500" height="500" />
+</p>
