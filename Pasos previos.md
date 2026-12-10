@@ -255,17 +255,32 @@ Al empezar el **void loop** leemos el valor del **potenciómetro** mediante **an
 
 En este reto trata sobre hacer que un **servomotor** se mueva poco a poco. En este caso, este primero se establece a **0** grados, después a **90** y después a **180** con una separación de **delay** de **1000** milisegundos, y al acabar el **loop** este vuelva a hacerlo.
 
+Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio.
+
 ## Código
 
 <img width="610" height="506" alt="image" src="https://github.com/user-attachments/assets/8052eafb-aee4-49bc-91c0-5fc55b373732" />
+#include <Servo.h>: Incluye la librería necesaria para controlar un servomotor.
+
+**Servo hombro** Crea la variante que permitirá controlar el servomotor llamado hombro.
+**int pinhombro = 3** Indica que el servomotor está conectado al **pin 3**.
+**int grados** Declara una variable para guardar los grados de giro del servomotor.
+En el **void setup()** se inicia la comunicación serie a **9600 baudios** y se configura el **pin 3** como salida.
+**hombro.attach(pinhombro)** Conecta el servomotor al pin indicado para poder controlarlo.
+En el **void loop()** El servomotor gira primero a **0°**, después a **90°** y finalmente a **180°**, esperando 1000 milisegundos entre cada movimiento.
+Este proceso se repite continuamente, haciendo que el servomotor se mueva entre esas tres posiciones.
 
 ## Montaje en Tinkercad
 
 <img width="749" height="504" alt="image" src="https://github.com/user-attachments/assets/d489497f-9d7a-4ce4-9055-c20d52e6e073" />
 
-Un **servomotor** es un actuador que cambia su posicion en un movimiento rotorio.
-
 # 7.1 Reto no dirigido 4
+
+## Codigo
+
+<img width="419" height="416" alt="image" src="https://github.com/user-attachments/assets/833897e6-e690-4d36-a55a-cbcf056e059f" />
+
+## Montaje en Tinkercad
 
 # 7.2 Reto no dirigido 5
 
