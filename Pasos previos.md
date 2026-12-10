@@ -352,6 +352,10 @@ En **void setup()**, se conecta el servomotor al **pin 3** y se inicia la comuni
 
 **Servo.write(rotacion)** Hace que el servomotor gire según la posición del potenciómetro.
 
+## Diagrama
+
+<img width="493" height="879" alt="Sin título (3)" src="https://github.com/user-attachments/assets/b5725505-7b9a-491e-984c-69e4e7cffa3f" />
+
 ## Montaje en tinkercad
 
 <img width="813" height="500" alt="montaje servo potenciometro" src="https://github.com/user-attachments/assets/a0e4b2d9-9a64-4d55-91e7-70d2b1288e5c" />
