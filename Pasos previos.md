@@ -298,6 +298,8 @@ El segundo bucle for hace que vuelva desde **180°** hasta **0°**, disminuyendo
 
 <img width="784" height="539" alt="image" src="https://github.com/user-attachments/assets/02cd0aed-7565-4dbc-9b1d-9a2c9de97df7" />
 
+[![Ver vídeo](https://img.youtube.com/vi/Rgc8uHjP4hA/0.jpg)](https://www.youtube.com/watch?v=Rgc8uHjP4hA)
+
 # 7.2 Reto no dirigido 5
 
 En este reto el objetivo era hacer girar un **servomotor** gracias a un **potenciómetro**, cada vez que girabas el **potenciómetro** el valor recibido seria mapeado a valores entre **0 y 180** para aplicarlo a el **servomotor** indicado.
@@ -317,6 +319,8 @@ En **void setup()**, se conecta el servomotor al **pin 3** y se inicia la comuni
 
 <img width="813" height="500" alt="montaje servo potenciometro" src="https://github.com/user-attachments/assets/a0e4b2d9-9a64-4d55-91e7-70d2b1288e5c" />
 
+[![Ver vídeo](https://img.youtube.com/vi/0fXt_40QbUA/0.jpg)](https://www.youtube.com/watch?v=0fXt_40QbUA)
+
 # 7.3 Reto no dirigido 6
 
 En este reto el objetivo era hacer girar un **servomotor** gracias a un **motor ultrasónico**, donde este calcularia la distancia recibida y mapear esos valores aun rango de **0 a 180** que se podría aplicar a este **servomotor** ya mencionado.
@@ -335,6 +339,6 @@ En el **void loop()** se mide la distancia con el **sensor ultrasónico.**
 La distancia se convierte en un valor de **0 a 180** mediante mapeado y se muestra en el monitor serie.
 Finalmente, el **servomotor** gira según el valor calculado y el proceso se repite continuamente.
 
-<p align="center">
-<vid src="Vídeos/circuit-design-terrific-crift-snaget-tinkercad-google-chrome-2026-12-04-12-10-49_Zz6OfJy5.mp4" width="500" height="500" />
-</p>
+## Video
+
+[![Ver vídeo](https://img.youtube.com/vi/p1TEmQbbqbo/0.jpg)](https://www.youtube.com/watch?v=p1TEmQbbqbo)
