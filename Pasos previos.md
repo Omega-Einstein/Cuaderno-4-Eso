@@ -323,6 +323,8 @@ En este reto el objetivo era hacer girar un **servomotor** gracias a un **motor 
 
 ## Codigo
 
+<img width="320" height="485" alt="image" src="https://github.com/user-attachments/assets/260bfbbb-ff74-424e-862f-34c0920f0d89" />
+
 Se incluyen las librerías **Servo.h** y **Ultrasonic.h.**
 Se crea la variable **Servo** para el **servomotor**.
 Se definen los pines **TRIG** para el **12** y **ECHO** para el **11** del sensor ultrasónico.
